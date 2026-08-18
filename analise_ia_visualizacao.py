@@ -21,7 +21,7 @@ from google.colab import files
 uploaded = files.upload()
 #upload do dataset
 
-df = pd.read_csv("dados.csv")
+df = pd.read_csv("data/dados.csv")
 df.head()
 #leitura do dataset
 
